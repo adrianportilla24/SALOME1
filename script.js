@@ -3,7 +3,7 @@
 // CONFIGURACIÓN DE WHATSAPP
 // ==========================================
 // Número de Colombia: indicativo 57 + número.
-const WHATSAPP_NUMBER = "311 3377313";
+const WHATSAPP_NUMBER = "3113377313";
 
 
 // ==========================================
